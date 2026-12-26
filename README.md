@@ -163,6 +163,9 @@ Editor icons and sound effects for game development.
 
 [SBox Cool](https://sbox.cool) - An API with a library of various useful tools (some paid some free).
 
+### Server List
+[sboxlist](https://sboxlist.com) - Dedicated s&box servers that are online now, with the game mode, map and player count.
+
 ### Sister Sites
 [The Ultimate Resource Guide](https://sbox.game/f/resources/1071/1/#post4) by SubZero  
 [Freaks Beginner Resources](https://discord.com/channels/833983068468936704/1489462089654210801)
